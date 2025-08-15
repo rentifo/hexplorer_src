@@ -1,0 +1,42 @@
+package id2g0wie01hzf5he01iycw7;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:cpp#Class#srec_input_filter_checksum_bitnot:oiref><oihard>
+@__modelType reference 
+*/
+class reference {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_filter_checksum_negative:oiref><oihard>
+@__modelType reference 
+*/
+class reference1 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_filter_checksum_positive:oiref><oihard>
+@__modelType reference 
+*/
+class reference2 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions <oigroup:<oiref:cpp#Class#srec_input_filter_checksum_positive:oiref>=10,250,200,197,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_input_filter_checksum_bitnot:oiref>=10,10,200,197,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_input_filter_checksum_negative:oiref>=230,10,200,197,1:oigroup> 
+*/
+class __positions {
+}

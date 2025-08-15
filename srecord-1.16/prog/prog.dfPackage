@@ -1,0 +1,51 @@
+package id3s2xue01hzf5he01iydea;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:design#Class#idta6ge01hzf5he01iydh2.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.prog.srec_info:oiref> 
+*/
+class reference {
+}
+/**
+@__ref <oiref:design#Class#id9xv0e01hzf5he01iydgi.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.prog.srec_cmp:oiref> 
+*/
+class reference8 {
+}
+/**
+@__ref <oiref:design#Class#id1jl6ie01hzf5he01iydf4.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.prog.srec_cat:oiref> 
+*/
+class reference9 {
+}
+/**
+@shapeType DependencyLink
+@__modelType link
+@__ref <oiref:design#Class#id26zyie01hzf5he01iycna.diagram:oiref><oihard>
+@automatic 
+*/
+class link {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions 
+*/
+class __positions {
+}

@@ -1,0 +1,203 @@
+package id26hwie01hzf5he01iyd21;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:cpp#Class#srec_output_file_signetics:oiref><oihard>
+@__modelType reference 
+*/
+class reference {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_fairchild:oiref><oihard>
+@__modelType reference 
+*/
+class reference59 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_dec_binary:oiref><oihard>
+@__modelType reference 
+*/
+class reference60 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_fastload:oiref><oihard>
+@__modelType reference 
+*/
+class reference61 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_wilson:oiref><oihard>
+@__modelType reference 
+*/
+class reference62 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_basic:oiref><oihard>
+@__modelType reference 
+*/
+class reference63 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_spasm:oiref><oihard>
+@__modelType reference 
+*/
+class reference64 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_binary:oiref><oihard>
+@__modelType reference 
+*/
+class reference65 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_tektronix:oiref><oihard>
+@__modelType reference 
+*/
+class reference66 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_c:oiref><oihard>
+@__modelType reference 
+*/
+class reference67 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_ascii_hex:oiref><oihard>
+@__modelType reference 
+*/
+class reference68 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_tektronix_extended:oiref><oihard>
+@__modelType reference 
+*/
+class reference69 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_os65v:oiref><oihard>
+@__modelType reference 
+*/
+class reference70 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_needham:oiref><oihard>
+@__modelType reference 
+*/
+class reference71 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_cosmac:oiref><oihard>
+@__modelType reference 
+*/
+class reference72 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_vhdl:oiref><oihard>
+@__modelType reference 
+*/
+class reference73 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_mos_tech:oiref><oihard>
+@__modelType reference 
+*/
+class reference74 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_atmel_generic:oiref><oihard>
+@__modelType reference 
+*/
+class reference75 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_emon52:oiref><oihard>
+@__modelType reference 
+*/
+class reference76 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_formatted_binary:oiref><oihard>
+@__modelType reference 
+*/
+class reference77 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_asm:oiref><oihard>
+@__modelType reference 
+*/
+class reference78 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_intel:oiref><oihard>
+@__modelType reference 
+*/
+class reference79 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_ti_tagged:oiref><oihard>
+@__modelType reference 
+*/
+class reference80 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_spectrum:oiref><oihard>
+@__modelType reference 
+*/
+class reference81 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_srecord:oiref><oihard>
+@__modelType reference 
+*/
+class reference82 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_output_file_four_packed_code:oiref><oihard>
+@__modelType reference 
+*/
+class reference83 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions <oigroup:<oiref:cpp#Class#srec_output_file_wilson:oiref>=670,10,200,302,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_cosmac:oiref>=1101,350,200,318,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_atmel_generic:oiref>=230,1110,200,254,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_tektronix:oiref>=450,730,200,302,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_vhdl:oiref>=1101,710,199,366,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_spasm:oiref>=230,430,200,270,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_c:oiref>=670,350,191,398,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_needham:oiref>=1110,10,200,302,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_asm:oiref>=1321,370,200,334,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_intel:oiref>=1320,750,200,286,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_mos_tech:oiref>=10,1130,200,270,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_spectrum:oiref>=10,1450,200,277,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_formatted_binary:oiref>=1330,10,200,318,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_emon52:oiref>=450,1110,200,270,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_binary:oiref>=450,430,200,261,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_os65v:oiref>=881,690,200,302,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_basic:oiref>=10,750,200,334,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_ascii_hex:oiref>=890,10,200,302,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_fastload:oiref>=450,10,200,382,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_ti_tagged:oiref>=1320,1070,200,334,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_tektronix_extended:oiref>=881,350,200,302,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_four_packed_code:oiref>=1541,370,200,318,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_fairchild:oiref>=230,10,200,318,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_signetics:oiref>=10,10,200,286,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_srecord:oiref>=1550,10,200,302,1:oigroup>
+<oigroup:<oiref:cpp#Class#srec_output_file_dec_binary:oiref>=10,370,200,334,1:oigroup> 
+*/
+class __positions {
+}

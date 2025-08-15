@@ -1,0 +1,48 @@
+package id24ku2e01hzf5he01iycsa;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:design#Class#id3jd3le01hzf5he01iycuj.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.include.srec.input.filter:oiref> 
+*/
+class reference {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_filter:oiref><oihard>
+@__modelType reference 
+*/
+class reference51 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file:oiref><oihard>
+@__modelType reference 
+*/
+class reference52 {
+}
+/**
+@__ref <oiref:design#Class#id4r7roe01hzf5he01iyct4.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.include.srec.input.file:oiref> 
+*/
+class reference53 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions 
+*/
+class __positions {
+}

@@ -1,0 +1,29 @@
+package id4rd6xe01hzf5he01iyd3f;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:design#Class#id32zixe01hzf5he01iyd3z.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.lib.common.quit:oiref> 
+*/
+class reference {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions 
+*/
+class __positions {
+}

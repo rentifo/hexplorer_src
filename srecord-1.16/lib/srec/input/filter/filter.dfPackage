@@ -1,0 +1,29 @@
+package id1isyie01hzf5he01iyd7b;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:design#Class#id4gpy3e01hzf5he01iyd85.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.lib.srec.input.filter.checksum:oiref> 
+*/
+class reference {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions 
+*/
+class __positions {
+}

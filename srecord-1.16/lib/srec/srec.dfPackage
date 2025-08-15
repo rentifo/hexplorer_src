@@ -1,0 +1,45 @@
+package id251ice01hzf5he01iyd4j;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:design#Class#id2bkvre01hzf5he01iyd5d.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.lib.srec.input:oiref> 
+*/
+class reference {
+}
+/**
+@__ref <oiref:design#Class#id41gr2e01hzf5he01iydad.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.lib.srec.output:oiref> 
+*/
+class reference93 {
+}
+/**
+@__ref <oiref:design#Class#id3iuqe01hzf5he01iyd8p.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.lib.srec.memory:oiref> 
+*/
+class reference94 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions <oigroup:<oiref:design#Class#id41gr2e01hzf5he01iydad.diagram:oiref>=113,10,83,104,1:oigroup>
+<oigroup:<oiref:design#Class#id3iuqe01hzf5he01iyd8p.diagram:oiref>=10,170,83,104,1:oigroup>
+<oigroup:<oiref:design#Class#id2bkvre01hzf5he01iyd5d.diagram:oiref>=10,10,83,120,1:oigroup> 
+*/
+class __positions {
+}

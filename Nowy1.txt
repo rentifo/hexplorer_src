@@ -1,0 +1,12 @@
+PS C:\Users\marcin\Documents\programming\hex\hexplorer_src> mingw32-make
+g++.exe -c hexplorer.cpp
+In file included from hex_common.h:12:0,
+                 from position.h:5,
+                 from tool.h:7,
+                 from hexplorer.cpp:9:
+srecord-1.16/include/srec/input.h:31:27: fatal error: format_printf.h: No such file or directory
+ #include <format_printf.h>
+                           ^
+compilation terminated.
+Makefile:8: recipe for target 'hexplorer.o' failed
+mingw32-make: *** [hexplorer.o] Error 1

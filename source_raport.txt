@@ -1,0 +1,187 @@
+Line Counter - Version 1.00 (build 3.1)
+Counts the code and comment lines in C/C++/C# source files.
+Copyright (c) 2003, Noel Danjou <webmaster@noeld.com>.
+
+> Process files in sub-directories
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src
+
+............................
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\grafika
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\hash
+
+........
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\libdisasm
+
+...........
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\others
+
+......
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\etc
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\etc\template
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include
+
+..........
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\quit
+
+...
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\srec
+
+.....
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\srec\input
+
+...
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\srec\input\file
+
+.......................
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\srec\input\filter
+
+.................
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\srec\input\filter\checksum
+
+...
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\srec\memory
+
+..
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\srec\memory\walker
+
+....
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\srec\output
+
+.
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\include\srec\output\file
+
+..........................
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\common
+
+.
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\common\quit
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\srec
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\srec\input
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\srec\input\file
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\srec\input\filter
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\srec\input\filter\checksum
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\srec\memory
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\srec\memory\walker
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\srec\output
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\lib\srec\output\file
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\man
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\man\man1
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\man\man5
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\prog
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\prog\srec_cat
+
+.
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\prog\srec_cmp
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\prog\srec_info
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\test
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\srecord-1.16\test\00
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\winhex
+
+
+
+Processing path: C:\Documents and Settings\icy\Moje dokumenty\programming\hexplorer_src\winhex11
+
+
+
+Global Summary
+--------------------------------------------------------
+  Total number of lines:               40539
+  Total number of lines of code:       30454
+  Total number of empty lines:         3144
+  Total number of comment lines:       4564
+  Total number of empty comment lines: 2377
+--------------------------------------------------------
+
+152 file(s) processed.
+
+Done.

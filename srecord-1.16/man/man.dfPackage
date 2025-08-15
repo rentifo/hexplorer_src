@@ -1,0 +1,36 @@
+package idzapie01hzf5he01iydc1;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:design#Class#id1w5gme01hzf5he01iyddq.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.man.man5:oiref> 
+*/
+class reference {
+}
+/**
+@__ref <oiref:design#Class#idzjpne01hzf5he01iydcv.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.man.man1:oiref> 
+*/
+class reference1 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions 
+*/
+class __positions {
+}

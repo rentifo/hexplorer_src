@@ -1,0 +1,154 @@
+package id4r7roe01hzf5he01iyct4;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:cpp#Class#srec_input_file_emon52:oiref><oihard>
+@__modelType reference 
+*/
+class reference {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_cosmac:oiref><oihard>
+@__modelType reference 
+*/
+class reference13 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_spasm:oiref><oihard>
+@__modelType reference 
+*/
+class reference14 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_dec_binary:oiref><oihard>
+@__modelType reference 
+*/
+class reference15 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_atmel_generic:oiref><oihard>
+@__modelType reference 
+*/
+class reference16 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_spectrum:oiref><oihard>
+@__modelType reference 
+*/
+class reference17 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_signetics:oiref><oihard>
+@__modelType reference 
+*/
+class reference18 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_ti_tagged:oiref><oihard>
+@__modelType reference 
+*/
+class reference19 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_wilson:oiref><oihard>
+@__modelType reference 
+*/
+class reference20 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_needham:oiref><oihard>
+@__modelType reference 
+*/
+class reference21 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_formatted_binary:oiref><oihard>
+@__modelType reference 
+*/
+class reference22 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_os65v:oiref><oihard>
+@__modelType reference 
+*/
+class reference23 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_ascii_hex:oiref><oihard>
+@__modelType reference 
+*/
+class reference24 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_tektronix:oiref><oihard>
+@__modelType reference 
+*/
+class reference25 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_mos_tech:oiref><oihard>
+@__modelType reference 
+*/
+class reference26 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_srecord:oiref><oihard>
+@__modelType reference 
+*/
+class reference27 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_binary:oiref><oihard>
+@__modelType reference 
+*/
+class reference28 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_tektronix_extended:oiref><oihard>
+@__modelType reference 
+*/
+class reference29 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_intel:oiref><oihard>
+@__modelType reference 
+*/
+class reference30 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_fairchild:oiref><oihard>
+@__modelType reference 
+*/
+class reference31 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_four_packed_code:oiref><oihard>
+@__modelType reference 
+*/
+class reference32 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_input_file_fastload:oiref><oihard>
+@__modelType reference 
+*/
+class reference33 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions 
+*/
+class __positions {
+}

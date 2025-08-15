@@ -1,0 +1,360 @@
+package id3bptoe01hzf5he01iycee;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:cpp#Class#cRecent:oiref><oihard>
+@__modelType reference 
+*/
+class reference {
+}
+/**
+@__ref <oiref:cpp#Class#member:oiref><oihard>
+@__modelType reference 
+*/
+class reference3 {
+}
+/**
+@__ref <oiref:design#Class#idxrppe01hzf5he01iycg2.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#bak:oiref> 
+*/
+class reference4 {
+}
+/**
+@__ref <oiref:cpp#Class#cMediaAccess:oiref><oihard>
+@__modelType reference 
+*/
+class reference5 {
+}
+/**
+@__ref <oiref:design#Class#id4mcvge01hzf5he01iycje.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#libdisasm:oiref> 
+*/
+class reference6 {
+}
+/**
+@__ref <oiref:cpp#Class#DisassemblerDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference7 {
+}
+/**
+@__ref <oiref:cpp#Class#SimpleDataDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference8 {
+}
+/**
+@__ref <oiref:cpp#Class#Font:oiref><oihard>
+@__modelType reference 
+*/
+class reference9 {
+}
+/**
+@__ref <oiref:cpp#Class#cFileType:oiref><oihard>
+@__modelType reference 
+*/
+class reference10 {
+}
+/**
+@__ref <oiref:design#Class#id1jdw9e01hzf5he01hzgx6.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#diagrams:oiref> 
+*/
+class reference11 {
+}
+/**
+@__ref <oiref:cpp#Class#PixelDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference12 {
+}
+/**
+@__ref <oiref:cpp#Class#ListChildDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference13 {
+}
+/**
+@__ref <oiref:cpp#Class#macro:oiref><oihard>
+@__modelType reference 
+*/
+class reference14 {
+}
+/**
+@__ref <oiref:design#Class#idulkye01hzf5he01iycgm.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#hash:oiref> 
+*/
+class reference15 {
+}
+/**
+@__ref <oiref:cpp#Class#MultiClipboard:oiref><oihard>
+@__modelType reference 
+*/
+class reference16 {
+}
+/**
+@__ref <oiref:cpp#Class#ucContainer:oiref><oihard>
+@__modelType reference 
+*/
+class reference17 {
+}
+/**
+@__ref <oiref:cpp#Class#ChecksumDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference18 {
+}
+/**
+@__ref <oiref:cpp#Class#PatternsDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference19 {
+}
+/**
+@__ref <oiref:cpp#Class#ChildDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference20 {
+}
+/**
+@__ref <oiref:cpp#Class#tag_ix86ExOpcodes:oiref><oihard>
+@__modelType reference 
+*/
+class reference21 {
+}
+/**
+@__ref <oiref:cpp#Class#srec_win_quit:oiref><oihard>
+@__modelType reference 
+*/
+class reference22 {
+}
+/**
+@__ref <oiref:cpp#Class#fill_mode:oiref><oihard>
+@__modelType reference 
+*/
+class reference23 {
+}
+/**
+@__ref <oiref:cpp#Class#cPosition:oiref><oihard>
+@__modelType reference 
+*/
+class reference24 {
+}
+/**
+@__ref <oiref:cpp#Class#tag_ix3dNowopcodes:oiref><oihard>
+@__modelType reference 
+*/
+class reference25 {
+}
+/**
+@__ref <oiref:cpp#Class#cDiskAccess:oiref><oihard>
+@__modelType reference 
+*/
+class reference26 {
+}
+/**
+@__ref <oiref:cpp#Class#tagAsmRet:oiref><oihard>
+@__modelType reference 
+*/
+class reference27 {
+}
+/**
+@__ref <oiref:cpp#Class#tagix86Param:oiref><oihard>
+@__modelType reference 
+*/
+class reference28 {
+}
+/**
+@__ref <oiref:cpp#Class#type:oiref><oihard>
+@__modelType reference 
+*/
+class reference29 {
+}
+/**
+@__ref <oiref:cpp#Class#hexColors:oiref><oihard>
+@__modelType reference 
+*/
+class reference30 {
+}
+/**
+@__ref <oiref:cpp#Class#SViewerDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference31 {
+}
+/**
+@__ref <oiref:design#Class#id1k2g9e01hzf5he01iydj0.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#windows:oiref> 
+*/
+class reference32 {
+}
+/**
+@__ref <oiref:cpp#Class#NavigatorDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference33 {
+}
+/**
+@__ref <oiref:cpp#Class#OccurenceDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference34 {
+}
+/**
+@__ref <oiref:cpp#Class#FourierDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference35 {
+}
+/**
+@__ref <oiref:cpp#Class#structure:oiref><oihard>
+@__modelType reference 
+*/
+class reference36 {
+}
+/**
+@__ref <oiref:design#Class#id3cvdpe01hzf5he01iycbc.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#hex:oiref> 
+*/
+class reference37 {
+}
+/**
+@__ref <oiref:cpp#Class#tagDisasmRet:oiref><oihard>
+@__modelType reference 
+*/
+class reference38 {
+}
+/**
+@__ref <oiref:cpp#Class#tag_ix86opcodes:oiref><oihard>
+@__modelType reference 
+*/
+class reference39 {
+}
+/**
+@__ref <oiref:cpp#Class#NavigatorFindDlg:oiref><oihard>
+@__modelType reference 
+*/
+class reference40 {
+}
+/**
+@__ref <oiref:cpp#Class#tag_REGISTRY_DISASM:oiref><oihard>
+@__modelType reference 
+*/
+class reference41 {
+}
+/**
+@__ref <oiref:design#Class#id1naq3e01hzf5he01iyck8.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16:oiref> 
+*/
+class reference42 {
+}
+/**
+@__ref <oiref:cpp#Class#cUndo:oiref><oihard>
+@__modelType reference 
+*/
+class reference43 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions <oigroup:<oiref:cpp#Extends#PatternsDlg#ListChildDlg:oiref>=718,768,836,551:oigroup>
+<oigroup:<oiref:design#Class#id1jdw9e01hzf5he01hzgx6.diagram:oiref>=3255,430,83,95,1:oigroup>
+<oigroup:<oiref:cpp#Extends#FourierDlg#ListChildDlg:oiref>=498,768,821,551:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#cFileType#filetype:oiref>=2439,212,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Class#OccurenceDlg:oiref>=838,768,113,133,1:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#MultiClipboard#vc:oiref>=2965,303,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Class#cMediaAccess:oiref>=2089,10,165,318,1:oigroup>
+<oigroup:<oiref:cpp#Extends#DisassemblerDlg#ListChildDlg:oiref>=304,768,806,551:oigroup>
+<oigroup:<oiref:cpp#Class#DisassemblerDlg:oiref>=230,768,148,174,1:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#structure#st:oiref>=1976,1132,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Class#PatternsDlg:oiref>=618,768,200,238,1:oigroup>
+<oigroup:<oiref:design#Class#id1naq3e01hzf5he01iyck8.diagram:oiref>=3261,1170,94,184,1:oigroup>
+<oigroup:<oiref:cpp#Extends#PixelDlg#ChildDlg:oiref>=963,393,963,296:oigroup>
+<oigroup:<oiref:cpp#Class#srec_win_quit:oiref>=2230,950,178,286,1:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#cRecent#pliki:oiref>=1361,1712,1361,1762,1451,1762,1451,1672,1401,1672:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#cFileType#filetype:oiref>=2403,264,2403,306,2477,306,2477,232,2435,232:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#macro#recording:oiref>=2650,267,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Class#ucContainer:oiref>=3255,570,183,334,1:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#MultiClipboard#vc:oiref>=2924,360,2924,407,3008,407,3008,323,2961,323:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#cUndo#undo:oiref>=3398,344,3398,385,3470,385,3470,313,3429,313:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#macro#mac:oiref>=2596,312,2596,372,2706,372,2706,262,2646,262:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#NavigatorDlg#pos:oiref>=1102,871,1208,871:oigroup>
+<oigroup:<oiref:cpp#Class#cPosition:oiref>=1208,768,187,366,1:oigroup>
+<oigroup:<oiref:cpp#Class#ChildDlg:oiref>=863,10,139,286,1:oigroup>
+<oigroup:<oiref:design#Class#id1k2g9e01hzf5he01iydj0.diagram:oiref>=3358,430,85,104,1:oigroup>
+<oigroup:<oiref:cpp#Class#macro:oiref>=2517,10,129,302,1:oigroup>
+<oigroup:<oiref:cpp#Class#tagix86Param:oiref>=2880,950,194,219,1:oigroup>
+<oigroup:<oiref:cpp#Class#structure:oiref>=1820,768,152,414,1:oigroup>
+<oigroup:<oiref:design#Class#id3cvdpe01hzf5he01iycbc.diagram:oiref>=1616,1470,83,104,1:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#hexColors#actual:oiref>=3197,119,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Class#tagAsmRet:oiref>=2709,950,151,155,1:oigroup>
+<oigroup:<oiref:cpp#Class#cFileType:oiref>=2274,10,161,254,1:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#ChildDlg#svd:oiref>=1006,249,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Extends#SimpleDataDlg#ListChildDlg:oiref>=1649,768,891,622,891,551:oigroup>
+<oigroup:<oiref:cpp#Class#type:oiref>=1915,393,137,315,1:oigroup>
+<oigroup:<oiref:cpp#Class#tag_ix3dNowopcodes:oiref>=2531,950,158,139,1:oigroup>
+<oigroup:<oiref:cpp#Class#PixelDlg:oiref>=925,393,200,222,1:oigroup>
+<oigroup:<oiref:cpp#Class#tagDisasmRet:oiref>=3094,950,158,171,1:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#SViewerDlg#tresc:oiref>=1788,975,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Class#cUndo:oiref>=3272,10,157,334,1:oigroup>
+<oigroup:<oiref:cpp#Class#NavigatorFindDlg:oiref>=975,1282,123,117,1:oigroup>
+<oigroup:<oiref:cpp#Class#ChecksumDlg:oiref>=10,768,200,398,1:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#macro#mac:oiref>=2650,242,28,16,0:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#cUndo#undo:oiref>=3433,293,28,16,0:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#SimpleDataDlg#all_data:oiref>=1696,768,1767,631:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#cRecent#position:oiref>=1301,1282,1301,1134:oigroup>
+<oigroup:<oiref:cpp#Extends#OccurenceDlg#ListChildDlg:oiref>=851,768,851,551:oigroup>
+<oigroup:<oiref:cpp#Extends#SViewerDlg#ListChildDlg:oiref>=1483,768,877,633,877,551:oigroup>
+<oigroup:<oiref:cpp#Extends#cDiskAccess#cMediaAccess:oiref>=2171,388,2171,328:oigroup>
+<oigroup:<oiref:cpp#Class#tag_ix86opcodes:oiref>=3272,950,158,171,1:oigroup>
+<oigroup:<oiref:cpp#Class#member:oiref>=1734,393,101,238,1:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#structure#st:oiref>=1942,1182,1942,1222,2012,1222,2012,1152,1972,1152:oigroup>
+<oigroup:<oiref:design#Class#idxrppe01hzf5he01iycg2.diagram:oiref>=3048,430,83,95,1:oigroup>
+<oigroup:<oiref:cpp#Class#tag_ix86ExOpcodes:oiref>=2052,950,158,155,1:oigroup>
+<oigroup:<oiref:cpp#Class#ListChildDlg:oiref>=776,393,129,158,1:oigroup>
+<oigroup:<oiref:cpp#Class#MultiClipboard:oiref>=2776,10,185,350,1:oigroup>
+<oigroup:<oiref:cpp#Class#NavigatorDlg:oiref>=971,768,131,206,1:oigroup>
+<oigroup:<oiref:design#Class#idulkye01hzf5he01iycgm.diagram:oiref>=1491,1470,105,168,1:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#member#typ:oiref>=1835,512,1915,512:oigroup>
+<oigroup:<oiref:cpp#Class#tag_REGISTRY_DISASM:oiref>=3094,1170,147,171,1:oigroup>
+<oigroup:<oiref:cpp#Class#fill_mode:oiref>=2428,950,83,171,1:oigroup>
+<oigroup:<oiref:cpp#Class#FourierDlg:oiref>=398,768,200,190,1:oigroup>
+<oigroup:<oiref:cpp#Class#cRecent:oiref>=1201,1282,200,430,1:oigroup>
+<oigroup:<oiref:cpp#Class#hexColors:oiref>=3048,10,145,158,1:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#hexColors#actual:oiref>=3164,168,3164,207,3232,207,3232,139,3193,139:oigroup>
+<oigroup:<oiref:design#Class#id4mcvge01hzf5he01iycje.diagram:oiref>=3375,1170,108,264,1:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#macro#recording:oiref>=2621,312,2621,347,2681,347,2681,287,2646,287:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#NavigatorDlg#pos:oiref>=1176,851,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Extends#NavigatorDlg#ListChildDlg:oiref>=1036,768,864,642,864,551:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#ChildDlg#svd:oiref>=975,296,975,333,1039,333,1039,269,1002,269:oigroup>
+<oigroup:<oiref:cpp#Class#cDiskAccess:oiref>=2072,388,200,238,1:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#SViewerDlg#tresc:oiref>=1552,995,1820,995:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#structure#skladniki:oiref>=1896,768,1805,631:oigroup>
+<oigroup:<oiref:cpp#Extends#ListChildDlg#ChildDlg:oiref>=884,393,884,296:oigroup>
+<oigroup:<oiref:cpp#Extends#ChecksumDlg#ListChildDlg:oiref>=110,768,791,551:oigroup>
+<oigroup:<oiref:cpp#Class#SimpleDataDlg:oiref>=1602,768,142,190,1:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#structure#skladniki:oiref>=1773,631,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Class#Font:oiref>=3151,430,84,174,1:oigroup>
+<oigroup:<oiref:cpp#Class#SViewerDlg:oiref>=1415,768,137,254,1:oigroup>
+<oigroup:<oiref:cpp#Extends#NavigatorFindDlg#NavigatorDlg:oiref>=1036,1282,1036,974:oigroup>
+*/
+class __positions {
+}

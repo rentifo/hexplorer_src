@@ -1,0 +1,76 @@
+[Config]
+Compilator.FileName=mingw32-make
+Compilator.SaveAll=0
+Compilator.Capture=0
+Compilator.HideOutput=0
+Compilator.LogType=0
+DefaultCPIndex=0
+LogtoEnd=1
+DontOpen=0
+AbsolutePath=0
+FileFormat=0
+ProjectFilesOnly=0
+[Project tree]
+Nowy projekt
+	+Hexplorer 3
+		undo.h
+		undo.cpp
+		undo.1.cpp
+		tool.h
+		tool.cpp
+		srec_win_quit.h
+		srec_win_quit.cpp
+		resource.h
+		position.h
+		position.cpp
+		mediaaccess.h
+		mediaaccess.cpp
+		mclip.h
+		mclip.cpp
+		macro.h
+		macro.cpp
+		ix86.h
+		hexplorer.h
+		hexplorer.cpp
+		hex_common.h
+		hex_common.cpp
+		fonts.h
+		fonts.cpp
+		fonts.1.cpp
+		filetype.h
+		filetype.cpp
+		disasm.h
+		container.h
+		container.cpp
+		about.cpp
+		hex_ver.ids
+		hex.nsi
+		Makefile
+[Open project files]
+0=hex_common.h
+1=Nowy1.txt
+2=Makefile
+3=srecord-1.16\include\srec\input.h
+4=srecord-1.16\include\srec\output.h
+5=hexplorer.cpp
+[Selected Project Files]
+Main=
+Selected=hexplorer.cpp
+[hex_common.h]
+TopLine=21
+Caret=17,44
+[Nowy1.txt]
+TopLine=1
+Caret=59,12
+[Makefile]
+TopLine=1
+Caret=41,7
+[srecord-1.16\include\srec\input.h]
+TopLine=1
+Caret=3,31
+[srecord-1.16\include\srec\output.h]
+TopLine=64
+Caret=23,46
+[hexplorer.cpp]
+TopLine=1
+Caret=39,32

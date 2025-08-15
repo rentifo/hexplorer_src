@@ -1,0 +1,780 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="about.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="container.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="filetype.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="fonts.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="hexplorer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="hex_common.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="macro.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="mclip.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="mediaaccess.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="position.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srec_win_quit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="tool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="undo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="hash\MD5.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="hash\MessageDigest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="hash\RIPEMD.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="hash\SHA.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="libdisasm\i386.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="libdisasm\i386_invariant.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="libdisasm\libdis.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="libdisasm\quikdis.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="libdisasm\testdis.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\arglex.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\crc16.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\crc32.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\interval.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\progname.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\quit.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\versn_stamp.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\vsnprintf.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\quit\exception.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\quit\normal.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\common\quit\prefix.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\arglex.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\arglex_output.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\memory.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\record.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\interval.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\ascii_hex.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\atmel_generic.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\binary.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\cosmac.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\dec_binary.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\emon52.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\fairchild.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\fastload.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\formatted_binary.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\four_packed_code.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\guess.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\intel.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\mos_tech.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\needham.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\os65v.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\signetics.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\spasm.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\spectrum.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\srecord.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\tektronix.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\tektronix_extended.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\ti_tagged.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\wilson.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\and.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\byte_swap.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\checksum.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\crc16.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\crc32.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\crop.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\fill.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\length.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\maximum.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\minimum.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\not.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\offset.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\or.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\split.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\unfill.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\unsplit.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\xor.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\checksum\bitnot.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\checksum\negative.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\checksum\positive.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\memory\chunk.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker\compare.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker\crc16.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker\crc32.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker\writer.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\ascii_hex.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\asm.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\atmel_generic.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\basic.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\binary.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\c.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\cosmac.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\dec_binary.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\emon52.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\fairchild.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\fastload.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\formatted_binary.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\four_packed_code.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\intel.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\mos_tech.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\needham.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\os65v.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\signetics.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\spasm.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\spectrum.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\srecord.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\tektronix.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\tektronix_extended.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\ti_tagged.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\vhdl.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\wilson.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\prog\srec_cat\arglex3.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\prog\srec_cat\main.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\prog\srec_cmp\main.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="srecord-1.16\prog\srec_info\main.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="container.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="disasm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="filetype.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="fonts.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="hexplorer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="hex_common.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ix86.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="macro.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="mclip.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="mediaaccess.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="position.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srec_win_quit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="tool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="undo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="hash\MD5.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="hash\MessageDigest.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="hash\RIPEMD.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="hash\SHA.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="libdisasm\bastard.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="libdisasm\extension.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="libdisasm\i386.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="libdisasm\i386_opcode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="libdisasm\libdis.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="libdisasm\vm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\arglex.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\config.messy.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\crc16.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\crc32.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\format_printf.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\interval.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\patchlevel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\progname.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\quit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\quit\exception.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\quit\normal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\quit\prefix.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\arglex.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\memory.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\record.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\interval.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\ascii_hex.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\atmel_generic.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\binary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\cosmac.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\dec_binary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\emon52.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\fairchild.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\fastload.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\formatted_binary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\four_packed_code.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\guess.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\intel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\mos_tech.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\needham.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\os65v.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\signetics.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\spasm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\spectrum.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\srecord.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\tektronix.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\tektronix_extended.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\ti_tagged.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\file\wilson.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\and.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\byte_swap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\checksum.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\crc16.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\crc32.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\crop.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\fill.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\length.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\maximum.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\minimum.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\not.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\offset.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\or.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\split.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\unfill.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\unsplit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\xor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\checksum\bitnot.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\checksum\negative.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\checksum\positive.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\memory\chunk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker\compare.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker\crc16.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker\crc32.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker\writer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\ascii_hex.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\asm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\atmel_generic.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\basic.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\binary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\c.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\cosmac.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\dec_binary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\emon52.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\fairchild.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\fastload.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\formatted_binary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\four_packed_code.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\intel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\mos_tech.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\needham.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\os65v.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\signetics.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\spasm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\spectrum.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\srecord.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\tektronix.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\tektronix_extended.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\ti_tagged.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\vhdl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\include\srec\output\file\wilson.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\lib\common\versn_stamp.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="srecord-1.16\prog\srec_cat\arglex3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="logo.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="rsrc.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="rsrc_rh.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="palette.bin">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="hexplorer_PAD.htm" />
+    <None Include="srecord-1.16\etc\download.html" />
+    <None Include="srecord-1.16\etc\mailing-list.html" />
+    <None Include="srecord-1.16\etc\srecord.html" />
+    <None Include="srecord-1.16\etc\windows.html" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,61 @@
+package idulkye01hzf5he01iycgm;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:cpp#Class#CSHA:oiref><oihard>
+@__modelType reference 
+*/
+class reference {
+}
+/**
+@__ref <oiref:cpp#Class#IMessageDigest:oiref><oihard>
+@__modelType reference 
+*/
+class reference54 {
+}
+/**
+@__ref <oiref:cpp#Class#SUI64:oiref><oihard>
+@__modelType reference 
+*/
+class reference55 {
+}
+/**
+@__ref <oiref:cpp#Class#CMD5:oiref><oihard>
+@__modelType reference 
+*/
+class reference56 {
+}
+/**
+@__ref <oiref:cpp#Class#CRIPEMD:oiref><oihard>
+@__modelType reference 
+*/
+class reference57 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions <oigroup:<oiref:cpp#Class#SUI64:oiref>=741,324,149,286,1:oigroup>
+<oigroup:<oiref:cpp#Extends#CSHA#IMessageDigest:oiref>=521,324,358,264:oigroup>
+<oigroup:<oiref:cpp#Extends#CMD5#IMessageDigest:oiref>=315,324,315,264:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#CSHA#m_aoui64Bits:oiref>=621,419,741,419:oigroup>
+<oigroup:<oiref:cpp#Class#CSHA:oiref>=421,324,200,734,1:oigroup>
+<oigroup:<oiref:cpp#Extends#CRIPEMD#IMessageDigest:oiref>=110,324,272,264:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#CSHA#m_aoui64Buf:oiref>=621,514,741,514:oigroup>
+<oigroup:<oiref:cpp#Class#CMD5:oiref>=230,324,171,318,1:oigroup>
+<oigroup:<oiref:cpp#Class#CRIPEMD:oiref>=10,324,200,654,1:oigroup>
+<oigroup:<oiref:cpp#Class#IMessageDigest:oiref>=229,10,173,254,1:oigroup> 
+*/
+class __positions {
+}

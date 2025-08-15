@@ -1,0 +1,72 @@
+package id1naq3e01hzf5he01iyck8;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:design#Class#idzapie01hzf5he01iydc1.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.man:oiref> 
+*/
+class reference {
+}
+/**
+@__ref <oiref:design#Class#id26zyie01hzf5he01iycna.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.include:oiref> 
+*/
+class reference58 {
+}
+/**
+@__ref <oiref:design#Class#id3otxje01hzf5he01iycm6.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.etc:oiref> 
+*/
+class reference59 {
+}
+/**
+@__ref <oiref:design#Class#id3s2xue01hzf5he01iydea.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.prog:oiref> 
+*/
+class reference60 {
+}
+/**
+@__ref <oiref:design#Class#id3ovp8e01hzf5he01iyd2l.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.lib:oiref> 
+*/
+class reference61 {
+}
+/**
+@__ref <oiref:design#Class#id30tj4e01hzf5he01iydhm.diagram:oiref><oihard>
+@__modelType reference
+@__fqn <oiref:#Package#srecord-1*16.test:oiref> 
+*/
+class reference62 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options option.showPackageContents.showShortcuts = true
+option.dependencyLinks.showBetweenClasses = true 
+*/
+class __options {
+}/**
+@__positions <oigroup:<oiref:design#Class#id3ovp8e01hzf5he01iyd2l.diagram:oiref>=319,10,83,120,1:oigroup>
+<oigroup:<oiref:design#Class#id3ovp8e01hzf5he01iyd2l.diagram.link:oiref>=319,70,299,70:oigroup>
+<oigroup:<oiref:design#Class#id3s2xue01hzf5he01iydea.diagram:oiref>=10,170,83,136,1:oigroup>
+<oigroup:<oiref:design#Class#id30tj4e01hzf5he01iydhm.diagram:oiref>=10,350,83,104,1:oigroup>
+<oigroup:<oiref:design#Class#idzapie01hzf5he01iydc1.diagram:oiref>=113,10,83,120,1:oigroup>
+<oigroup:<oiref:design#Class#id26zyie01hzf5he01iycna.diagram:oiref>=216,10,83,193,1:oigroup>
+<oigroup:<oiref:design#Class#id3otxje01hzf5he01iycm6.diagram:oiref>=10,10,83,104,1:oigroup>
+<oigroup:<oiref:design#Class#id3s2xue01hzf5he01iydea.diagram.link:oiref>=93,186,216,186:oigroup> 
+*/
+class __positions {
+}

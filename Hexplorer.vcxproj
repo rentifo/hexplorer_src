@@ -1,0 +1,340 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{BA574C53-AED2-7299-C3C6-83396EA6D0C1}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.16299.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+    </ClCompile>
+    <Link>
+      <TargetMachine>MachineX86</TargetMachine>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <TargetMachine>MachineX86</TargetMachine>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="about.cpp" />
+    <ClCompile Include="container.cpp" />
+    <ClCompile Include="filetype.cpp" />
+    <ClCompile Include="fonts.cpp" />
+    <ClCompile Include="hash\MD5.cpp" />
+    <ClCompile Include="hash\MessageDigest.cpp" />
+    <ClCompile Include="hash\RIPEMD.CPP" />
+    <ClCompile Include="hash\SHA.CPP" />
+    <ClCompile Include="hexplorer.cpp" />
+    <ClCompile Include="hex_common.cpp" />
+    <ClCompile Include="libdisasm\i386.c" />
+    <ClCompile Include="libdisasm\i386_invariant.c" />
+    <ClCompile Include="libdisasm\libdis.c" />
+    <ClCompile Include="libdisasm\quikdis.c" />
+    <ClCompile Include="libdisasm\testdis.c" />
+    <ClCompile Include="macro.cpp" />
+    <ClCompile Include="mclip.cpp" />
+    <ClCompile Include="mediaaccess.cpp" />
+    <ClCompile Include="position.cpp" />
+    <ClCompile Include="srecord-1.16\lib\common\arglex.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\crc16.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\crc32.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\interval.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\progname.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\quit.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\quit\exception.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\quit\normal.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\quit\prefix.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\versn_stamp.cc" />
+    <ClCompile Include="srecord-1.16\lib\common\vsnprintf.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\arglex.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\arglex_output.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\ascii_hex.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\atmel_generic.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\binary.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\cosmac.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\dec_binary.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\emon52.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\fairchild.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\fastload.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\formatted_binary.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\four_packed_code.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\guess.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\intel.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\mos_tech.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\needham.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\os65v.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\signetics.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\spasm.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\spectrum.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\srecord.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\tektronix.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\tektronix_extended.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\ti_tagged.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\file\wilson.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\and.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\byte_swap.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\checksum.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\checksum\bitnot.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\checksum\negative.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\checksum\positive.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\crc16.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\crc32.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\crop.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\fill.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\length.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\maximum.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\minimum.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\not.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\offset.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\or.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\split.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\unfill.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\unsplit.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\filter\xor.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\input\interval.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\memory.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\memory\chunk.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker\compare.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker\crc16.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker\crc32.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\memory\walker\writer.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\ascii_hex.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\asm.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\atmel_generic.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\basic.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\binary.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\c.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\cosmac.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\dec_binary.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\emon52.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\fairchild.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\fastload.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\formatted_binary.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\four_packed_code.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\intel.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\mos_tech.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\needham.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\os65v.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\signetics.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\spasm.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\spectrum.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\srecord.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\tektronix.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\tektronix_extended.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\ti_tagged.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\vhdl.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\output\file\wilson.cc" />
+    <ClCompile Include="srecord-1.16\lib\srec\record.cc" />
+    <ClCompile Include="srecord-1.16\prog\srec_cat\arglex3.cc" />
+    <ClCompile Include="srecord-1.16\prog\srec_cat\main.cc" />
+    <ClCompile Include="srecord-1.16\prog\srec_cmp\main.cc" />
+    <ClCompile Include="srecord-1.16\prog\srec_info\main.cc" />
+    <ClCompile Include="srec_win_quit.cpp" />
+    <ClCompile Include="tool.cpp" />
+    <ClCompile Include="undo.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="container.h" />
+    <ClInclude Include="disasm.h" />
+    <ClInclude Include="filetype.h" />
+    <ClInclude Include="fonts.h" />
+    <ClInclude Include="hash\MD5.h" />
+    <ClInclude Include="hash\MessageDigest.h" />
+    <ClInclude Include="hash\RIPEMD.H" />
+    <ClInclude Include="hash\SHA.H" />
+    <ClInclude Include="hexplorer.h" />
+    <ClInclude Include="hex_common.h" />
+    <ClInclude Include="ix86.h" />
+    <ClInclude Include="libdisasm\bastard.h" />
+    <ClInclude Include="libdisasm\extension.h" />
+    <ClInclude Include="libdisasm\i386.h" />
+    <ClInclude Include="libdisasm\i386_opcode.h" />
+    <ClInclude Include="libdisasm\libdis.h" />
+    <ClInclude Include="libdisasm\vm.h" />
+    <ClInclude Include="macro.h" />
+    <ClInclude Include="mclip.h" />
+    <ClInclude Include="mediaaccess.h" />
+    <ClInclude Include="position.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="srecord-1.16\include\arglex.h" />
+    <ClInclude Include="srecord-1.16\include\config.h" />
+    <ClInclude Include="srecord-1.16\include\config.messy.h" />
+    <ClInclude Include="srecord-1.16\include\crc16.h" />
+    <ClInclude Include="srecord-1.16\include\crc32.h" />
+    <ClInclude Include="srecord-1.16\include\format_printf.h" />
+    <ClInclude Include="srecord-1.16\include\interval.h" />
+    <ClInclude Include="srecord-1.16\include\patchlevel.h" />
+    <ClInclude Include="srecord-1.16\include\progname.h" />
+    <ClInclude Include="srecord-1.16\include\quit.h" />
+    <ClInclude Include="srecord-1.16\include\quit\exception.h" />
+    <ClInclude Include="srecord-1.16\include\quit\normal.h" />
+    <ClInclude Include="srecord-1.16\include\quit\prefix.h" />
+    <ClInclude Include="srecord-1.16\include\srec\arglex.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\ascii_hex.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\atmel_generic.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\binary.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\cosmac.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\dec_binary.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\emon52.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\fairchild.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\fastload.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\formatted_binary.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\four_packed_code.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\guess.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\intel.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\mos_tech.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\needham.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\os65v.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\signetics.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\spasm.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\spectrum.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\srecord.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\tektronix.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\tektronix_extended.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\ti_tagged.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\file\wilson.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\and.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\byte_swap.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\checksum.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\checksum\bitnot.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\checksum\negative.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\checksum\positive.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\crc16.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\crc32.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\crop.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\fill.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\length.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\maximum.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\minimum.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\not.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\offset.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\or.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\split.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\unfill.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\unsplit.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\filter\xor.h" />
+    <ClInclude Include="srecord-1.16\include\srec\input\interval.h" />
+    <ClInclude Include="srecord-1.16\include\srec\memory.h" />
+    <ClInclude Include="srecord-1.16\include\srec\memory\chunk.h" />
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker.h" />
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker\compare.h" />
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker\crc16.h" />
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker\crc32.h" />
+    <ClInclude Include="srecord-1.16\include\srec\memory\walker\writer.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\ascii_hex.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\asm.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\atmel_generic.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\basic.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\binary.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\c.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\cosmac.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\dec_binary.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\emon52.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\fairchild.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\fastload.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\formatted_binary.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\four_packed_code.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\intel.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\mos_tech.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\needham.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\os65v.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\signetics.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\spasm.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\spectrum.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\srecord.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\tektronix.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\tektronix_extended.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\ti_tagged.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\vhdl.h" />
+    <ClInclude Include="srecord-1.16\include\srec\output\file\wilson.h" />
+    <ClInclude Include="srecord-1.16\include\srec\record.h" />
+    <ClInclude Include="srecord-1.16\lib\common\versn_stamp.h" />
+    <ClInclude Include="srecord-1.16\prog\srec_cat\arglex3.h" />
+    <ClInclude Include="srec_win_quit.h" />
+    <ClInclude Include="tool.h" />
+    <ClInclude Include="undo.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="logo.rc" />
+    <ResourceCompile Include="rsrc.rc" />
+    <ResourceCompile Include="rsrc_rh.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="hexplorer_PAD.htm" />
+    <None Include="palette.bin" />
+    <None Include="srecord-1.16\etc\download.html" />
+    <None Include="srecord-1.16\etc\mailing-list.html" />
+    <None Include="srecord-1.16\etc\srecord.html" />
+    <None Include="srecord-1.16\etc\windows.html" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

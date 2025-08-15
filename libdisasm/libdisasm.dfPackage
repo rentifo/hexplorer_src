@@ -1,0 +1,102 @@
+package id4mcvge01hzf5he01iycje;
+
+/**
+@version 2.0
+@physicalPackage
+@__modelType diagram 
+*/
+class diagram {
+/**
+@__ref <oiref:cpp#Class#x86_table:oiref><oihard>
+@__modelType reference 
+*/
+class reference {
+}
+/**
+@__ref <oiref:cpp#Class#instr:oiref><oihard>
+@__modelType reference 
+*/
+class reference44 {
+}
+/**
+@__ref <oiref:cpp#Class#REGTBL_ENTRY:oiref><oihard>
+@__modelType reference 
+*/
+class reference45 {
+}
+/**
+@__ref <oiref:cpp#Class#SIB_byte:oiref><oihard>
+@__modelType reference 
+*/
+class reference46 {
+}
+/**
+@__ref <oiref:cpp#Class#INSTR:oiref><oihard>
+@__modelType reference 
+*/
+class reference47 {
+}
+/**
+@__ref <oiref:cpp#Class#code:oiref><oihard>
+@__modelType reference 
+*/
+class reference48 {
+}
+/**
+@__ref <oiref:cpp#Class#EXT__ARCH:oiref><oihard>
+@__modelType reference 
+*/
+class reference49 {
+}
+/**
+@__ref <oiref:cpp#Class#EXTENSION:oiref><oihard>
+@__modelType reference 
+*/
+class reference50 {
+}
+/**
+@__ref <oiref:cpp#Class#modRM_byte:oiref><oihard>
+@__modelType reference 
+*/
+class reference51 {
+}
+/**
+@__ref <oiref:cpp#Class#code_effect:oiref><oihard>
+@__modelType reference 
+*/
+class reference52 {
+}
+/**
+@__ref <oiref:cpp#Class#addr_exp:oiref><oihard>
+@__modelType reference 
+*/
+class reference53 {
+}
+}/**
+@__tags
+@shapeType ClassDiagram 
+*/
+class __tags {
+}/**
+@__options 
+*/
+class __options {
+}/**
+@__positions <oigroup:MemberLink#<oiref:cpp#Member#x86_table#table:oiref>=153,103,259,103:oigroup>
+<oigroup:<oiref:cpp#Class#instr:oiref>=259,10,130,251,1:oigroup>
+<oigroup:<oiref:cpp#Class#SIB_byte:oiref>=10,550,135,155,1:oigroup>
+<oigroup:<oiref:cpp#Class#EXT__ARCH:oiref>=638,10,179,507,1:oigroup>
+<oigroup:<oiref:cpp#Class#code:oiref>=165,550,160,315,1:oigroup>
+<oigroup:<oiref:cpp#Class#modRM_byte:oiref>=519,550,130,155,1:oigroup>
+<oigroup:<oiref:cpp#Class#EXTENSION:oiref>=345,550,154,187,1:oigroup>
+<oigroup:<oiref:cpp#Class#REGTBL_ENTRY:oiref>=409,10,123,171,1:oigroup>
+<oigroup:<oiref:cpp#Class#code_effect:oiref>=669,550,119,171,1:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#x86_table#table:oiref>=227,83,28,16,0:oigroup>
+<oigroup:<oiref:cpp#Class#addr_exp:oiref>=345,770,83,203,1:oigroup>
+<oigroup:Composite#supplierCardinality#MemberLink#<oiref:cpp#Member#EXT__ARCH#reg_table:oiref>=536,75,28,16,0:oigroup>
+<oigroup:MemberLink#<oiref:cpp#Member#EXT__ARCH#reg_table:oiref>=638,95,532,95:oigroup>
+<oigroup:<oiref:cpp#Class#INSTR:oiref>=10,750,130,267,1:oigroup>
+<oigroup:<oiref:cpp#Class#x86_table:oiref>=10,10,143,187,1:oigroup> 
+*/
+class __positions {
+}
